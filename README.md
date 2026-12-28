@@ -92,6 +92,12 @@ EduConnect-/
 ```
 
 ## Contributing
+## Team
+
+| Member | Main contributions |
+| [Paromita Paul Katha](https://github.com/Paromita44) | Classroom management, gradesheets, student directory, payment system |
+| [siamMR001](https://github.com/siamMR001) | Bus tracking, AI Socratic tutor, financial management, assignments, attendance, parent-teacher feedback |
+| [Md. Shariful Islam Tanvir](https://github.com/Tanveer1301) | Initial project setup, notices and events, deployment configuration |
 
 Contributions are welcome! Please follow the standard pull request process.
 
